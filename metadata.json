@@ -1,0 +1,10 @@
+{
+  "name": "DuoStream - Video Chat",
+  "description": "A simple and responsive 2-person video chat application with Bento Grid design, screen sharing, and real-time chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": []
+}
